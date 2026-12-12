@@ -1,0 +1,13 @@
+--- a/super_accounts.py
++++ b/super_accounts.py
+@@ -4,7 +4,9 @@
+ LABEL={'sekolah':'Sekolah','asesor':'Asesor','asesor2':'Asesor','pimpinan':'Pimpinan','banp':'Admin Provinsi','admin':'Admin Pusat'}
+ 
+ def allowed(a):
+-    return bool(a and a['role']=='admin' and a['school']==os.environ.get('SIAP_SUPER_ADMIN','admin.bsanp'))
++    if not a or a['role'] != 'admin':
++        return False
++    return a['school'] in {'admin.bsanp', os.environ.get('SIAP_SUPER_ADMIN') or 'admin.bsanp'}
+ 
+ def login_lock(db):
+     if hasattr(db,'raw'):
