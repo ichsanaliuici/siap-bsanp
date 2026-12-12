@@ -1,3 +1,17 @@
+# SIAP Terpadu • Mulai di sini
+
+**[Unduh SIAP_Terpadu.zip](https://github.com/ichsanaliuici/siap-bsanp/raw/b3712d1ff2958668671e9c9a07c558417d39a526/SIAP_Terpadu.zip)** · **[Baca panduan langkah demi langkah](./BACA_DULU.md)**
+
+Untuk server Linux dengan SIAP yang sudah berjalan melalui systemd, cukup unduh satu ZIP di atas. Jangan timpa folder aplikasi. Ikuti BACA_DULU.md untuk mengirim ZIP lewat PowerShell, memeriksa server dan menjalankan simulasi. Siapkan cadangan data sebelum pemasangan.
+
+- Mode utama memproses progres, rekap BAN-P, unggahan Word/Excel dan susulan sekolah v2.
+- Perbaikan nama sekolah dan akses admin dipilih terpisah. Ekspor akun asesor dijalankan hanya bila dibutuhkan.
+- SHA-256 ZIP versi ini adalah `62685b276fdce6ff81317eba4a5d468cf2a75629235f3d48e9ea7d83c8962836`.
+
+**Pilih satu cara saja.** Bagian di bawah untuk pengguna yang masih memakai empat ZIP terpisah. Lewati jika sudah menggunakan paket terpadu.
+
+---
+
 # Memperbarui SIAP di server lain
 
 **Jangan menimpa folder aplikasi dengan tujuh berkas di repo ini.** Panduan ini berlaku untuk SIAP yang sudah berjalan dengan Python 3 dan systemd serta sudah memiliki data. Server kosong memerlukan instalasi lengkap terlebih dahulu. Untuk Docker, gunakan prosedur deployment kontainer setempat.
